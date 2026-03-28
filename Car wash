@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Shine Car & Bike Wash - Udaipur</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.price {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #218838;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    background: #111;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚗 Royal Shine Car & Bike Wash</h1>
+    <p>Doorstep Washing Service in Udaipur</p>
+</header>
+
+<div class="section">
+    <h2>Our Services</h2>
+    <p class="price">Bike Wash – ₹80</p>
+    <p class="price">Car Wash – ₹120</p>
+    <p class="price">Interior Cleaning – ₹150</p>
+</div>
+
+<div class="section">
+    <h2>Why Choose Us?</h2>
+    <p>✔ Affordable Prices</p>
+    <p>✔ Doorstep Service</p>
+    <p>✔ Fast & Professional Work</p>
+</div>
+
+<div class="section">
+    <h2>Book Your Wash Now</h2>
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">Book on WhatsApp</a>
+    <p style="font-size: 14px;">(Add your WhatsApp number later in place of XXXXX)</p>
+</div>
+
+<footer>
+    <p>Service Area: Udaipur, Rajasthan</p>
+    <p>© 2026 Royal Shine Car & Bike Wash</p>
+</footer>
+
+</body>
+</html>
